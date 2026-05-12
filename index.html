@@ -1045,6 +1045,93 @@
 
 
 .chat-trigger:hover { transform: scale(1.1) rotate(15deg); }
+/* Mobile Optimization - 2030 Styling */
+@media (max-width: 768px) {
+    /* Navbar සැකසීම */
+    .navbar {
+        padding: 15px 5%;
+    }
+    .brand-text {
+        font-size: 18px;
+    }
+    .logo-area img {
+        height: 40px;
+    }
+    .nav-links {
+        display: none; /* Mobile වලදී මෙනුව සැඟවීම (වඩාත් පිරිසිදු පෙනුමට) */
+    }
+
+    /* Hero Section එකේ අකුරු කුඩා කිරීම */
+    .hero h1 {
+        font-size: 36px;
+        line-height: 1.2;
+    }
+    .hero p {
+        font-size: 15px;
+    }
+    .hero div {
+        flex-direction: column; /* බොත්තම් දෙක එක යට එක */
+        width: 100%;
+        gap: 10px !important;
+    }
+    .hero a {
+        padding: 12px 30px;
+        text-align: center;
+        width: 80%;
+    }
+
+    /* සේවා (Services) කාඩ් එකක් යට එකක් පෙන්වීම */
+    .service-grid {
+        grid-template-columns: 1fr;
+        padding: 0 5%;
+    }
+    .card {
+        padding: 25px;
+    }
+
+    /* නිමකළ ව්‍යාපෘති (Album) එක පේළියට දෙක බැගින් හෝ එක බැගින් */
+    .album-grid {
+        grid-template-columns: 1fr; /* දුරකථනයට එක බැගින් වඩාත් පැහැදිලියි */
+        gap: 15px;
+    }
+    .album-item {
+        height: 200px;
+    }
+
+    /* Info Panel එකේ පිහිටීම */
+    #info-panel {
+        width: 85%;
+        right: 7.5%;
+        top: 80px;
+    }
+
+    /* Floating Buttons කුඩා කිරීම */
+    .floating-actions {
+        bottom: 20px;
+        right: 20px;
+        gap: 10px;
+    }
+    .action-btn {
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+    }
+
+    /* Chat Widget එක දුරකථනයට ගැළපීම */
+    #chat-window {
+        width: 90vw;
+        height: 70vh;
+        left: 5vw;
+        bottom: 100px;
+    }
+    .chat-trigger {
+        width: 60px;
+        height: 60px;
+        font-size: 28px;
+        bottom: 20px;
+        left: 20px;
+    }
+}
 
     </style>
 
